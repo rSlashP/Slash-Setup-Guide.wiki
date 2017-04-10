@@ -1,1 +1,5 @@
-Welcome to the Slash-Setup-Guide wiki!
+Follow each step in order to install and configure SlashDiablo.
+Use the Table of Contents located on the right sidebar to navigate easily.
+
+
+[Step 1](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-1)
