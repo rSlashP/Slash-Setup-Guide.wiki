@@ -6,7 +6,7 @@ This guide is for Windows operating systems only.
 
 Follow each step in order to install and configure SlashDiablo.  
 
-Use the "Pages" pane located on the right sidebar to navigate easily.  
+Use the "Pages" right sidebar to navigate easily.  
 
 ***   
 # Steps:
