@@ -4,7 +4,7 @@
 ## Before You Begin:   
 This guide is for Windows operating systems only.
 
-Follow each step in order to install and configure SlashDiablo.  
+Follow each step, in order, to install and configure SlashDiablo.  
 
 Use the "Pages" sidebar (on the right) to navigate easily.  
 
