@@ -1,7 +1,7 @@
  ![Slash Logo](https://b.thumbs.redditmedia.com/P60DbgMZ8DNIQdF2TVZbHVmmCrWWKIOHJlRtgt4A4rM.png)
 # Setup Guide by SlashPanda
 
-## Notes:   
+## Before You Begin:   
 This guide is for Windows operating systems only.
 
 Follow each step in order to install and configure SlashDiablo.  
