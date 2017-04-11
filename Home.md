@@ -1,6 +1,5 @@
-SlashPanda's   
-![Slash Logo](https://b.thumbs.redditmedia.com/P60DbgMZ8DNIQdF2TVZbHVmmCrWWKIOHJlRtgt4A4rM.png)
-# Setup Guide
+ ![Slash Logo](https://b.thumbs.redditmedia.com/P60DbgMZ8DNIQdF2TVZbHVmmCrWWKIOHJlRtgt4A4rM.png)
+# Setup Guide by SlashPanda
 
 ### Notes:   
 This guide is for Windows operating systems only.
