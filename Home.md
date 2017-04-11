@@ -20,5 +20,12 @@ Use the "Pages" sidebar (on the right) to navigate easily.
 ### Additional Information  
 [Troubleshooting Errors](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Troubleshooting-Errors)   
 
-[About SlashDiablo & F.A.Q](https://github.com/rSlashP/Slash-Setup-Guide/wiki/About-SlashDiablo-&-F.A.Q)   
+[About SlashDiablo & F.A.Q](https://github.com/rSlashP/Slash-Setup-Guide/wiki/About-SlashDiablo-&-F.A.Q)     
 
+### Useful Links   
+* [SlashDiablo Subreddit](https://www.reddit.com/r/slashdiablo/)   
+* [Official Setup Guide / Wiki](http://reddit.com/r/slashdiablo/wiki/index/setup)   
+* [SlashDiablo Discord Server](https://discord.gg/0Xeb4YQwnUVhxisY)  
+* [SlashDiablo Rules](https://www.reddit.com/r/slashdiablo/wiki/index/about#wiki_a.29rules)   
+* [Armory](https://armory.slashgaming.net/)   
+* [Ladder Website](https://ladder.slashgaming.net/exp/overall)   
