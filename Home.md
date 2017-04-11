@@ -29,5 +29,5 @@ Use the "Pages" sidebar (on the right) to navigate easily.
 * [Official Setup Guide / Wiki](http://reddit.com/r/slashdiablo/wiki/index/setup)   
 * [Discord Server](https://discord.gg/0Xeb4YQwnUVhxisY)  
 * [Rules](https://www.reddit.com/r/slashdiablo/wiki/index/about#wiki_a.29rules)   
-* [Armory Wesite](https://armory.slashgaming.net/)   
+* [Armory Website](https://armory.slashgaming.net/)   
 * [Ladder Website](https://ladder.slashgaming.net/exp/overall)   
