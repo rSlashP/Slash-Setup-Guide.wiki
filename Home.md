@@ -1,5 +1,5 @@
-## SlashPanda's   
-![Slash Logo](https://b.thumbs.redditmedia.com/P60DbgMZ8DNIQdF2TVZbHVmmCrWWKIOHJlRtgt4A4rM.png)   
+SlashPanda's   
+![Slash Logo](https://b.thumbs.redditmedia.com/P60DbgMZ8DNIQdF2TVZbHVmmCrWWKIOHJlRtgt4A4rM.png)
 # Setup Guide
 
 ### Notes:   
