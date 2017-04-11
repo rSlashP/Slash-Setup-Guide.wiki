@@ -22,6 +22,8 @@ Use the "Pages" sidebar (on the right) to navigate easily.
 
 [About SlashDiablo & F.A.Q](https://github.com/rSlashP/Slash-Setup-Guide/wiki/About-SlashDiablo-&-F.A.Q)     
 
+***
+
 ### Useful Links   
 * [SlashDiablo Subreddit](https://www.reddit.com/r/slashdiablo/)   
 * [Official Setup Guide / Wiki](http://reddit.com/r/slashdiablo/wiki/index/setup)   
