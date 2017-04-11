@@ -9,8 +9,8 @@ Use the "Pages" right sidebar to navigate easily.
 
 ***   
 # Steps:
-*## [Step 1: Installing Diablo 2](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-1:-Installing-Diablo-2)
-*## [Step 2: Configuring Diablo 2](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-2:-Configuring-Diablo-2)
-*## [Step 3: Opening Multiple Clients (optional)](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-3:-Opening-Multiple-Clients-(optional))
-*## [Step 4: Opening Multiple Clients (optional)](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-4:-Installing-&-Configuring-MapHack-(optional))
-*## [Step 5: Sven's GLide Wrapper (optional)](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-5:-Installing-Sven%E2%80%99s-Glide-Wrapper-(optional))
+* ## [Step 1: Installing Diablo 2](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-1:-Installing-Diablo-2)  
+* ## [Step 2: Configuring Diablo 2](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-2:-Configuring-Diablo-2)  
+* ## [Step 3: Opening Multiple Clients (optional)](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-3:-Opening-Multiple-Clients-(optional))  
+* ## [Step 4: Opening Multiple Clients (optional)](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-4:-Installing-&-Configuring-MapHack-(optional))  
+* ## [Step 5: Sven's GLide Wrapper (optional)](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-5:-Installing-Sven%E2%80%99s-Glide-Wrapper-(optional))  
