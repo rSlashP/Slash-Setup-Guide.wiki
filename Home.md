@@ -25,7 +25,7 @@ Use the "Pages" sidebar (on the right) to navigate easily.
 ### Useful Links   
 * [SlashDiablo Subreddit](https://www.reddit.com/r/slashdiablo/)   
 * [Official Setup Guide / Wiki](http://reddit.com/r/slashdiablo/wiki/index/setup)   
-* [SlashDiablo Discord Server](https://discord.gg/0Xeb4YQwnUVhxisY)  
-* [SlashDiablo Rules](https://www.reddit.com/r/slashdiablo/wiki/index/about#wiki_a.29rules)   
-* [Armory](https://armory.slashgaming.net/)   
+* [Discord Server](https://discord.gg/0Xeb4YQwnUVhxisY)  
+* [Rules](https://www.reddit.com/r/slashdiablo/wiki/index/about#wiki_a.29rules)   
+* [Armory Wesite](https://armory.slashgaming.net/)   
 * [Ladder Website](https://ladder.slashgaming.net/exp/overall)   
