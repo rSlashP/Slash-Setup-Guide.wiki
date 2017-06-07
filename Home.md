@@ -8,6 +8,8 @@ Follow each step, in its entirety, to install and configure SlashDiablo.
 
 Use the "Pages" sidebar (on the right) to navigate easily.  
 
+If you are having trouble look the [Troubleshooting Errors page](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Troubleshooting-Errors). If the solution to your problem is not there please join the Discord Server and navigate to the Help & Technical text chat channel. [Click here to join the Discord Server](https://discordapp.com/invite/0Xeb4YQwnUVhxisY)
+
 ***   
 ## Steps:
 * [Step 1: Installing Diablo 2](https://github.com/rSlashP/Slash-Setup-Guide/wiki/Step-1:-Installing-Diablo-2)  
