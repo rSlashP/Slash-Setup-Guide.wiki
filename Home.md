@@ -2,6 +2,10 @@
 # Setup Guide by SlashPanda
 
 ## Before You Begin:   
+*You can not patch down from 1.14 versions of Diablo II.*
+
+*Do not download the game from battle.net/blizzard because it will be patched to 1.14.*
+
 This guide is for Windows operating systems only.
 
 Follow each step, in its entirety, to install and configure SlashDiablo.  
